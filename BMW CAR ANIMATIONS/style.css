@@ -1,0 +1,440 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  /* min-height: 100vh; */
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.glass-nav {
+  padding: 8px 12px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.glass-nav ul {
+  display: flex;
+  gap: 6px;
+  list-style: none;
+}
+
+.glass-nav a {
+  position: relative;
+  display: block;
+  padding: 10px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: color 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  isolation: isolate;
+}
+
+/* Liquid glass pill on hover */
+.glass-nav a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(16px) saturate(200%);
+  -webkit-backdrop-filter: blur(16px) saturate(200%);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.65),
+    inset 0 -1px 1px rgba(255, 255, 255, 0.1),
+    0 4px 16px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  transform: scale(0.88);
+  transition:
+    opacity 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+    transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  z-index: -1;
+}
+
+/* Top shine — iPhone glass highlight */
+.glass-nav a::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 18%;
+  right: 18%;
+  height: 45%;
+  border-radius: 50%;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  opacity: 0;
+  transform: scale(0.9);
+  transition:
+    opacity 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+    transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.glass-nav a:hover {
+  color: rgba(255, 255, 255, 1);
+}
+
+.glass-nav a:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.glass-nav a:hover::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.glass-nav a:active::before {
+  transform: scale(0.96);
+  background: rgba(255, 255, 255, 0.28);
+}
+.hero{
+    height: 90vh;
+    
+    background-color: #fff;
+}
+.back-video{
+   /* position: absolute; */
+   right: 0;
+   left: 0;
+   z-index: 1; 
+   width: 100%;
+}
+.porse{
+  height: 300px;
+  width: 100%;
+  background: #000;
+  position: relative;
+  overflow: hidden;
+}
+
+.track{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  width: max-content;
+  animation: scroll-left 25s linear infinite;
+}
+
+.div1{
+  height: 200px;
+  width: 180px;
+  flex: 0 0 180px;
+  padding: 5px;
+  background: #564848;
+  background-clip: content-box;
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* .div1:hover{
+  transform: scale(1.1);
+  z-index: 1;
+} */
+
+.car1 {
+  background-image: url("poches yellow.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 1.5px solid yellow;
+}
+.car1:hover{
+   background-position: cover;
+  background-size: cover;
+  transform: scale(200%);
+}
+
+.car2 {
+  background-image: url("porse911.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 1.5px solid aqua;
+}
+.car2:hover{
+   background-position: cover;
+  background-size: cover;
+  transform: scale(200%);
+}
+
+.car3 {
+  background-image: url("bmw.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 2px solid salmon;
+}
+.car:hover{
+   background-position: cover;
+  background-size: cover;
+  transform: scale(200%);
+}
+
+.car4{
+  background-image: url("bmw 2.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 1.5px solid rgba(134, 192, 54, 0.589);
+}
+.car4:hover{
+   background-position: cover;
+  background-size: cover;
+  transform: scale(200%);
+}
+
+.car5{
+  background-image: url("bmw 3 .jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 1.5px solid rgba(72, 29, 83, 0.609);
+}
+.car5:hover{
+   background-position: cover;
+  background-size: cover;
+  transform: scale(200%);
+}
+
+
+
+.car6{
+  background-image: url("bmw 4.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 1.5px solid rgba(23, 77, 158, 0.678);
+}
+.car5:hover{
+   background-position: cover;
+  background-size: cover;
+  transform: scale(200%);
+}
+
+.car7{
+  background-image: url("bmw 6.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 1.5px solid rgba(170, 182, 189, 0.589);
+}
+.car7:hover{
+   background-position: cover;
+  background-size: cover;
+  transform: scale(200%);
+}
+
+.car8{
+  background-image: url("bmw.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border: 1.5px solid rgba(86, 116, 135, 0.589);
+}
+.car8:hover{
+  background-position: cover;
+  background-size: cover;
+  transform: scale(200%);
+}
+
+@keyframes scroll-left{
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.heading-blur{
+  /* color: red; */
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  
+  
+
+}
+#advantage{
+  /* color: red; */
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-align: center;
+  margin-top: 5%;
+font-style: oblique;
+  font-weight: 900;
+  animation-timeline: view();
+  animation-range: entery 20% cover 100vh;
+  
+  animation: spin both;
+  animation-timeline: view();
+  animation-range: entry 205 cover 100vh;
+
+
+
+}
+
+  
+  @keyframes spin {
+    from {
+      opacity: 0;
+      transform: translateY(100px);
+     }
+    to { 
+      opacity: 1;
+      transform: translateY(0);
+     }
+  }
+
+
+
+
+
+
+
+.text{
+  font-family: Arial, Helvetica, sans-serif;
+  color: #522222;
+  justify-content: center;
+  display: flex;
+  text-shadow: #994949;
+  text-wrap-style: balance;
+  margin: 50px;
+  text-transform: uppercase;
+border: 2px dotted rgb(84, 125, 84);
+/* display: block; */
+  border-radius: 50px;
+  border-color: aqua;
+  animation: autoBlueAnimtion linear both ;
+  animation-timeline: view(50% auto);
+}
+
+.downdiv{
+  height: 900px;
+  width: 100%;
+  background-color: #000;
+  display: flex;
+  margin: 10px;
+  gap: 20%;
+  position: relative;
+  padding: 20px;
+justify-content: space-evenly;
+
+}
+@keyframes autoBlueAnimtion{
+  0%{
+    filter: blur(20x);
+  }
+  30%,45%{
+    filter: blur(0px);
+  }
+  70%{
+    filter: blur(20px);
+  }
+  100%{
+    filter: blur(0px);
+  }
+}
+.downfirstdiv{
+  height: 200px;
+  width: 200px;
+  background: #8a5e5e;
+  
+  
+}
+.downfirstdiv1{
+  /* height: 100%; */
+  /* width: 100vh; */
+  /* width: 100%px; */
+  /* background-color: #2e2727; */
+  /* margin-top: 50%; */
+  /* position: relative; */
+  /* top: 50%;
+  left: 20px; */
+  height: 100%;
+  /* width: 100%; */
+  background: #2e2727;
+  padding: 20px;
+  flex: 1;
+  background-image: url(bmw\ 2.jpg);
+}
+.downfirstdiv2{
+  background: #ca0707;
+  height: 100%;
+  width: 1100px;
+  background-image: url(bmw\ 3\ .jpg);
+
+/* position: relative; */
+flex: 1;
+
+}
+.logodiv{
+  height: 100px;
+  width: 200px;
+  border-radius: 50%;
+  background-color: #844a4a;
+}
+footer{
+  height: 100px;
+  width: 100%;
+  background-color: #000;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+}
+.icons{
+  /* display: inline-flex; */
+  align-items: center;
+  /* justify-content: space-evenly; */
+  gap: 10px;
+  font-weight: 500;
+  font-size: x-large;
+  border: 2px solid rgb(92, 181, 181);
+  border-radius: 5px;
+  display: flex;
+  position: relative;
+  /* display: inline-block; */
+  /* display: inline-block; */
+}
+.icons:hover{
+  /* background-color: #667eea; */
+}
+.icons::after,.icons::before{
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  /* background-color: #43bbd0; */
+background-image: conic-gradient(red,blue);
+  /* background-image: co ; */
+  top: 50%;
+  left: 50%;
+  translate: -50%-50%;
+  z-index: -1;
+  padding: 5px;
+}
